@@ -10,8 +10,9 @@ import os
 ENTRY = (
     "Formula: [Name], saw [site detail] costing ~[odd $]/mo in "
     "[quiet loss]; [tiny fix], no [feared trade-off]. Example: Maya, "
-    "saw BrightCart's trial emails end day 9 of 14 costing "
-    "~$3,847/mo in silent churn; one day-11 nudge, no discounts."
+    "saw BrightCart's abandoned-trial emails end day 9 of 14 costing "
+    "~$3,847.19/mo in silent trial churn; one day-11 reactivation "
+    "nudge, no discounts."
 )
 
 GATE_MAX_CHARS = 280
@@ -26,8 +27,9 @@ def check_entry() -> None:
     for slot in ("[Name]", "[site detail]", "[odd $]", "[quiet loss]",
                  "[tiny fix]", "[feared trade-off]"):
         assert slot in ENTRY, slot
-    for filled in ("Maya", "day 9 of 14", "$3,847/mo",
-                   "silent churn", "day-11 nudge", "no discounts"):
+    for filled in ("Maya", "day 9 of 14", "$3,847.19/mo",
+                   "silent trial churn", "day-11 reactivation nudge",
+                   "no discounts"):
         assert filled in ENTRY, filled
     assert ENTRY.startswith("Formula: [Name], saw [site detail]")
     assert ENTRY.endswith("no discounts.")

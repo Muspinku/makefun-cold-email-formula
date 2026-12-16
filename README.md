@@ -7,13 +7,14 @@
 Entry for the make.fun bounty
 [The Cold-Email Subject Line Formula](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68):
 a tiny Python program that writes one reusable fill-in subject-line
-formula plus one filled example (37 words, inside the 280-character
+formula plus one filled example (39 words, inside the 280-character
 gate) to `/output/entry.txt`.
 
 The formula stacks what a busy stranger actually opens for: proof the
 sender looked (`saw [site detail]`), an odd exact money leak
-(`~$3,847/mo in silent churn`), a tiny concrete fix (`one day-11
-nudge`), and the feared trade-off removed (`no discounts`). Five
+(`~$3,847.19/mo in silent trial churn`), a tiny concrete fix (`one
+day-11 reactivation nudge`), and the feared trade-off removed (`no
+discounts`). Five
 obvious slots refill for any recipient or offer, and the example
 follows the formula slot for slot.
 
